@@ -6,7 +6,7 @@ date: 2026-12-20
 
 ## What happens
 - One wave an hour, in Alpha, Beta and Gamma, from about 12:30 to about 23:30 server time
-- Each wave brings up to 1,000 Seekers and 1,000 Phantasms to DS-4 in each world
+- Each wave brings up to 800 Seekers and 800 Phantasms to DS-4 in each world
 - They are **gamma tier**: they carry the Greek letter in front of their name, have the hit points, shield and damage of the gamma tier, and a kill pays the gamma tier's multiplier
 - DS-4 holds at most 2,000 aliens, so when the last wave is still alive, a new wave can come in smaller
 
