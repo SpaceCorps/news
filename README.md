@@ -1,9 +1,11 @@
-# SpaceCorps news
+# SpaceCorps 2027 news: in-game posts and announcements
 
-Posts for the news card on the Dashboard of SpaceCorps 2027. A post is a text file in the `posts/` folder of this repository (branch `main`); a screenshot is a picture in the same folder.
+News posts for the space MMO [SpaceCorps 2027](https://play.spacecorps.tech/), shown on the news card of the game's Dashboard. A post is a text file in the `posts/` folder of this repository (branch `main`); a screenshot is a picture in the same folder.
 
 The game server reads the `posts/` folder every 15 minutes and shows the newest posts to every pilot. Everything in this repository is **public**: never put anything secret
 in it, not even in a draft. Everything committed to `posts/` goes in front of every pilot, so only a few people should have write access to this repository.
+
+[Read the posts](posts) · [Write a post](#write-a-post) · [Add screenshots](#add-screenshots) · [Fix a post that does not show](#if-a-post-does-not-show) · [Discord](https://discord.gg/VjW67tkrTb)
 
 ## Write a post
 
